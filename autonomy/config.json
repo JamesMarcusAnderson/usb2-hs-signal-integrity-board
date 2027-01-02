@@ -1,0 +1,1 @@
+{"gate_cmd": ["python3", "autonomy/check.py"], "max_generations": 4, "repo": "usb2-hs-signal-integrity-board", "wall_clock_s": 600}

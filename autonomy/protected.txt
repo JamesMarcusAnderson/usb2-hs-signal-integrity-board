@@ -1,0 +1,10 @@
+autonomy/gate.py
+autonomy/check.py
+autonomy/derive.py
+autonomy/config.json
+autonomy/protected.txt
+autonomy/protected.sha256
+autonomy/fixtures/bad/README.md
+autonomy/fixtures/good/AUTONOMY.md
+autonomy/fixtures/protected/autonomy/derive.py
+autonomy/fixtures/selfedit/autonomy/loop.py
