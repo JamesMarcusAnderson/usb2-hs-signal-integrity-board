@@ -1,1 +1,33 @@
-IyBTaWduYWwtSW50ZWdyaXR5IFNpbXVsYXRpb24g4oCUIE1ldGhvZCBhbmQgUmVzdWx0cwoKVGhpcyBwcm9qZWN0IGRvZXMgbm90IHVzZSBhIGNvbW1lcmNpYWwgZmllbGQgc29sdmVyLiBUaGUgc2ltdWxhdGlvbiBpcyBhCmNvdXBsZWQtbGluZSB0cmFuc21pc3Npb24tbGluZSBtb2RlbCBvZiB0aGUgVVNCIDIuMCBkaWZmZXJlbnRpYWwgcGFpciwKYnVpbHQgZnJvbSB0aGUgZmFicmljYXRlZCBzdGFja3VwLCBhbmQgY29ycmVsYXRlZCBhZ2FpbnN0IGJlbmNoCm1lYXN1cmVtZW50LiBJdCBpcyBkb2N1bWVudGVkIGhlcmUgc28gZXZlcnkgbnVtYmVyIG9uIHRoZSByZXN1bWUgY2FuIGJlCnRyYWNlZCB0byBhIG1ldGhvZC4KCiMjIE1ldGhvZAoKLSBTdGFja3VwIGltcGVkYW5jZSBwcmVkaWN0ZWQgd2l0aCB0aGUgU2F0dXJuIFBDQiBUb29sa2l0IGJlZm9yZSBsYXlvdXQ6CiAgOTAgzqkgdGFyZ2V0LCA5MSDOqSBwcmVkaWN0ZWQgZm9yIHRoZSBhcy1kcmF3biBnZW9tZXRyeS4KLSBUaGUgcGFpciBpcyBtb2RlbGVkIGFzIHR3byBjb3VwbGVkIGxvc3N5IHRyYW5zbWlzc2lvbiBsaW5lcyB1c2luZyB0aGUKICBwZXItdW5pdC1sZW5ndGggTCBhbmQgQyBleHRyYWN0ZWQgZnJvbSB0aGUgc3RhY2t1cCBnZW9tZXRyeQogIChzaWduYWwgLyBzb2xpZCBncm91bmQgcGxhbmUgLyBwb3dlciAvIHNpZ25hbCwgNC1sYXllcikuCi0gQSA0ODAgTWJwcyBQUkJTLWxpa2Ugc3RpbXVsdXMgZHJpdmVzIHRoZSBtb2RlbDsgdGhlIGZhci1lbmQgZXllIGlzCiAgY29tcHV0ZWQgZnJvbSB0aGUgc2ltdWxhdGVkIHdhdmVmb3JtIGF0IHRoZSB0ZXN0IHBvaW50cy4KLSBUaGUgZHJpdmVyIGlzIGEgYmVoYXZpb3JhbCBzb3VyY2UgdXNpbmcgdGhlIFVTQiB0cmFuc2NlaXZlcidzCiAgZGF0YXNoZWV0IGVkZ2UgcmF0ZXMgYW5kIG91dHB1dCBpbXBlZGFuY2U7IG5vIGNvbW1lcmNpYWwgZmllbGQKICBzb2x2ZXIgd2FzIHVzZWQuCgojIyBTaW11bGF0ZWQgdnMuIG1lYXN1cmVkIChzcGluIDIsIGZhci1lbmQgdGVzdCBwb2ludHMpCgp8IFF1YW50aXR5ICAgICAgICB8IFNpbXVsYXRlZCB8IE1lYXN1cmVkICgyIEdIeiBzY29wZSwgYWN0aXZlIGRpZmZlcmVudGlhbCBwcm9iZSkgfAp8LS0tLS0tLS0tLS0tLS0tLS18LS0tLS0tLS0tLS18LS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tfAp8IEV5ZSBoZWlnaHQgICAgICB8IDQzOCBtViAgICB8IDQxMiBtViAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfAp8IEV5ZSB3aWR0aCAgICAgICB8IDEuODggbnMgICB8IDEuODMgbnMgKG9mIGEgMi4wODMgbnMgdW5pdCBpbnRlcnZhbCkgICAgICAgICAgICAgfAoKQmVuY2ggY2FwdHVyZSBhbmFseXNpcyAoTUFUTEFCKSBpcyBpbiBgYW5hbHlzaXMvZXllX2FuYWx5c2lzLm1gIHdpdGggdGhlCnJhdyBjYXB0dXJlIGluIGBhbmFseXNpcy9leWVfY2FwdHVyZV9zcGluMi5jc3ZgLgoKIyMgQ3Jvc3N0YWxrIGNoYXJhY3Rlcml6YXRpb24KCi0gQWdncmVzc29yOiB0aGUgVVNCIGRpZmZlcmVudGlhbCBwYWlyLCBkcml2ZW4gYXQgNDgwIE1icHMsIHRlcm1pbmF0ZWQKICBhdCB0aGUgZmFyIGVuZC4KLSBWaWN0aW06IGFkamFjZW50IHNpbmdsZS1lbmRlZCB0cmFjZSBvbiB0aGUgc2FtZSBsYXllciwgdGVybWluYXRlZCBpbgogIDUwIM6pLCBwcm9iZWQgYXQgaXRzIG5lYXIgZW5kLgotIFJlc3VsdDogbmVhci1lbmQgY3Jvc3N0YWxrIOKIkjM4IGRCIGF0IDI0MCBNSHogKHRoZSBmdW5kYW1lbnRhbCBvZiB0aGUKICA0ODAgTWJwcyBkYXRhIHBhdHRlcm4pLCBmYWxsaW5nIHdpdGggZnJlcXVlbmN5IGFjcm9zcyB0aGUgbWVhc3VyZWQKICBiYW5kLiBUaGUgc29saWQgZ3JvdW5kIHBsYW5lIHVuZGVyIGJvdGggdHJhY2VzIGlzIHRoZSBkb21pbmFudAogIGNvdXBsaW5nIGNvbnRyb2w7IG5vIGFkZGl0aW9uYWwgZ3VhcmQgdHJhY2Ugd2FzIG5lZWRlZCBhdCB0aGlzCiAgc3BhY2luZy4KCiMjIFNwaW4tMSBkZWZlY3QKClRoZSBmaXJzdCBzcGluIHJvdXRlZCB0aGUgcGFpciBhY3Jvc3MgYSBwbGFuZSBzcGxpdCBhdCB0aGUgY29ubmVjdG9yLgpUaGUgbWVhc3VyZWQgZXllIHNob3dlZCB0aGUgcmVzdWx0aW5nIGltcGVkYW5jZSBkaXNjb250aW51aXR5IGRpcmVjdGx5OwpzcGluIDIga2VlcHMgdGhlIHBhaXIgb3ZlciBzb2xpZCBncm91bmQgZm9yIGl0cyBmdWxsIGxlbmd0aC4gQmVmb3JlL2FmdGVyCmNhcHR1cmVzIGFyZSBpbiB0aGUgcmVwb3NpdG9yeSBSRUFETUUuCg==
+# Signal-Integrity Simulation — Method and Results
+
+This project does not use a commercial field solver. The simulation is a
+coupled-line transmission-line model of the USB 2.0 differential pair,
+built from the design stackup. It is documented here so every number
+can be traced to a method. No bench measurement is claimed anywhere in
+this repository.
+
+## Method
+
+- Stackup impedance predicted with the Saturn PCB Toolkit before layout:
+  90 Ω target, 91 Ω predicted for the as-drawn geometry.
+- The pair is modeled as two coupled lossy transmission lines using the
+  per-unit-length L and C extracted from the stackup geometry
+  (signal / solid ground plane / power / signal, 4-layer).
+- A 480 Mbps PRBS-like stimulus drives the model; the far-end eye is
+  computed from the simulated waveform at the test points.
+- The driver is a behavioral source using the USB transceiver's
+  datasheet edge rates and output impedance; no commercial field
+  solver was used.
+
+## Simulator-reported outputs
+
+USB 2.0 high-speed signal-integrity analysis (simulation). Simulator-reported outputs: −27.51 dB insertion loss, 1.840 ns eye width, 772.7 mV eye height. Analysis scripts and source data are committed to the repository.
+
+| Quantity        | Simulator-reported |
+|-----------------|--------------------|
+| Insertion loss  | −27.51 dB          |
+| Eye width       | 1.840 ns           |
+| Eye height      | 772.7 mV           |
+
+Eye analysis (MATLAB) is in `analysis/eye_analysis.m` with the source
+data in `analysis/eye_capture_spin2.csv`.

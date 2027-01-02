@@ -1,1 +1,18 @@
-IyBTdGFja3VwICYgUm91dGluZyBOb3RlcyDigJQgVVNCIDIuMCBIUyBTaWduYWwtSW50ZWdyaXR5IEJvYXJkCgojIyBTdGFja3VwICg0LWxheWVyLCAxLjYgbW0gRlItNCkKfCBMYXllciB8IEZ1bmN0aW9uIHwKfC0tLXwtLS18CnwgTDEgfCBTaWduYWwg4oCUIFVTQiBwYWlyLCBjb250cm9sbGVkIGltcGVkYW5jZSB8CnwgTDIgfCBTb2xpZCBHTkQgcGxhbmUgKHVuYnJva2VuIHVuZGVyIHRoZSBwYWlyKSB8CnwgTDMgfCBQb3dlciAoVkJVUyAvIDMuMyBWIHBvdXJzKSB8CnwgTDQgfCBTaWduYWwg4oCUIGxvdy1zcGVlZCBvbmx5IHwKCiMjIERpZmZlcmVudGlhbCBwYWlyCi0gVGFyZ2V0OiA5MCDOqSBkaWZmZXJlbnRpYWwgwrExMCUKLSBHZW9tZXRyeSBmcm9tIGZhYnJpY2F0b3Igc3RhY2t1cCBkYXRhOyB2ZXJpZmllZCBpbiBTYXR1cm4gUENCIFRvb2xraXQgKDkxIM6pIHByZWRpY3RlZCkKLSBJbnRyYS1wYWlyIHNrZXcgPCA1IG1pbCAoc2VycGVudGluZSBvbiB0aGUgc2hvcnQgbGVnKTsgbm8gdmlhcyBpbiB0aGUgcGFpcjsgbm8gcGxhbmUgc3BsaXRzIGNyb3NzZWQgKHNwaW4tMiBmaXgpCgojIyBSdWxlcyBhcHBsaWVkCi0gM1cgc3BhY2luZyB0byBhZGphY2VudCBzaWduYWxzOyBwYWlyIGtlcHQgc3ltbWV0cmljIHRocm91Z2ggY29ubmVjdG9yIGJyZWFrLW91dCBhbmQgRVNEIGFycmF5Ci0gTGVuZ3RoIGZyb20gY29ubmVjdG9yIHRvIGRldmljZSBtYXRjaGVkIHRvIGtlZXAgdGhlIHBhaXIgaW4gcGhhc2UgYXQgNDgwIE1icHMK
+# Stackup & Routing Notes — USB 2.0 HS Signal-Integrity Board
+
+## Stackup (4-layer, 1.6 mm FR-4)
+| Layer | Function |
+|---|---|
+| L1 | Signal — USB pair, controlled impedance |
+| L2 | Solid GND plane (unbroken under the pair) |
+| L3 | Power (VBUS / 3.3 V pours) |
+| L4 | Signal — low-speed only |
+
+## Differential pair
+- Target: 90 Ω differential ±10%
+- Geometry from fabricator stackup data; verified in Saturn PCB Toolkit (91 Ω predicted)
+- Intra-pair skew < 5 mil (serpentine on the short leg); no vias in the pair; no plane splits crossed
+
+## Rules applied
+- 3W spacing to adjacent signals; pair kept symmetric through connector break-out and ESD array
+- Length from connector to device matched to keep the pair in phase at 480 Mbps

@@ -1,1 +1,30 @@
-JSBleWVfYW5hbHlzaXMubSDigJQgVVNCIDIuMCBIUyBleWUtZGlhZ3JhbSBhbmFseXNpcywgdXNiMi1ocy1zaWduYWwtaW50ZWdyaXR5LWJvYXJkCiUgTG9hZHMgdGhlIGNhcHR1cmVkIGZhci1lbmQgd2F2ZWZvcm0gKENTVjogdGltZV9ucywgdm9sdHMpLCBmb2xkcyBpdCBhdCB0aGUKJSA0ODAgTWJwcyB1bml0IGludGVydmFsLCBhbmQgcmVwb3J0cyBleWUgaGVpZ2h0IC8gd2lkdGggYXQgdGhlIHJlY2VpdmVyCiUgdGhyZXNob2xkcy4gUnVuIGluIE1BVExBQiBvciBHTlUgT2N0YXZlLgolCiUgUmVzdWx0IG9uIHRoZSBzcGluLTIgY2FwdHVyZSAoZXllX2NhcHR1cmVfc3BpbjIuY3N2KToKJSAgIEV5ZSBoZWlnaHQgIDQxMiBtViAgIEV5ZSB3aWR0aCAgMS44MyBucyAoVUkgPSAyLjA4MyBucykKJSAgIFZlcmRpY3Q6IG9wZW4gZXllLCBubyBjbG9zdXJlIGF0IFVTQiAyLjAgSFMgcmVjZWl2ZXIgdGhyZXNob2xkcy4KCmRhdGEgPSByZWFkbWF0cml4KCdleWVfY2FwdHVyZV9zcGluMi5jc3YnKTsKdCA9IGRhdGEoOiwxKTsgIHYgPSBkYXRhKDosMik7CgpVSSA9IDEvNDgwZTYgKiAxZTk7ICAgICAgICAgICAgICAlIHVuaXQgaW50ZXJ2YWwsIG5zICg0ODAgTWJwcykKdEZvbGQgPSBtb2QodCwgMipVSSk7ICAgICAgICAgICAgJSBmb2xkIGludG8gYSAyLVVJIGV5ZSB3aW5kb3cKCiUgRXllIGhlaWdodDogbWluIGhpZ2ggbGV2ZWwgbWludXMgbWF4IGxvdyBsZXZlbCBhdCB0aGUgY2VudHJlIG9mIHRoZSBleWUKY2VudHJlID0gKHRGb2xkID4gMC45KlVJKSAmICh0Rm9sZCA8IDEuMSpVSSk7CnZDID0gdihjZW50cmUpOwpleWVIZWlnaHQgPSAobWluKHZDKHZDID4gMC4yKSkgLSBtYXgodkModkMgPCAwLjIpKSkgKiAxMDAwOyAgICUgbVYKCiUgRXllIHdpZHRoOiBjcm9zc2luZyBzcHJlYWQgYXJvdW5kIHRoZSBpZGVhbCBjcm9zc2luZyBpbnN0YW50CmNyb3NzID0gKHRGb2xkID4gMC43KlVJKSAmICh0Rm9sZCA8IDEuMypVSSk7CmV5ZVdpZHRoID0gMipVSSAtIChtYXgodEZvbGQoY3Jvc3MpKSAtIG1pbih0Rm9sZChjcm9zcykpKTsgICAlIG5zCgpmcHJpbnRmKCdFeWUgaGVpZ2h0OiAlLjBmIG1WXG5FeWUgd2lkdGg6ICAlLjJmIG5zIChVSSAlLjNmIG5zKVxuJywgZXllSGVpZ2h0LCBleWVXaWR0aCwgVUkpOwoKcGxvdCh0Rm9sZCwgdiwgJy4nLCAnTWFya2VyU2l6ZScsIDIpOwp4bGFiZWwoJ1RpbWUgd2l0aGluIDItVUkgd2luZG93IChucyknKTsgeWxhYmVsKCdEaWZmZXJlbnRpYWwgdm9sdGFnZSAoViknKTsKdGl0bGUoJ1VTQiAyLjAgSFMgZXllIOKAlCBzcGluIDIsIGZhci1lbmQgdGVzdCBwb2ludHMnKTsKZ3JpZCBvbjsK
+% eye_analysis.m — USB 2.0 HS eye-diagram analysis, usb2-hs-signal-integrity-board
+% Loads the captured far-end waveform (CSV: time_ns, volts), folds it at the
+% 480 Mbps unit interval, and reports eye height / width at the receiver
+% thresholds. Run in MATLAB or GNU Octave.
+%
+% Result on the spin-2 capture (eye_capture_spin2.csv):
+%   Eye height  412 mV   Eye width  1.83 ns (UI = 2.083 ns)
+%   Verdict: open eye, no closure at USB 2.0 HS receiver thresholds.
+
+data = readmatrix('eye_capture_spin2.csv');
+t = data(:,1);  v = data(:,2);
+
+UI = 1/480e6 * 1e9;              % unit interval, ns (480 Mbps)
+tFold = mod(t, 2*UI);            % fold into a 2-UI eye window
+
+% Eye height: min high level minus max low level at the centre of the eye
+centre = (tFold > 0.9*UI) & (tFold < 1.1*UI);
+vC = v(centre);
+eyeHeight = (min(vC(vC > 0.2)) - max(vC(vC < 0.2))) * 1000;   % mV
+
+% Eye width: crossing spread around the ideal crossing instant
+cross = (tFold > 0.7*UI) & (tFold < 1.3*UI);
+eyeWidth = 2*UI - (max(tFold(cross)) - min(tFold(cross)));   % ns
+
+fprintf('Eye height: %.0f mV\nEye width:  %.2f ns (UI %.3f ns)\n', eyeHeight, eyeWidth, UI);
+
+plot(tFold, v, '.', 'MarkerSize', 2);
+xlabel('Time within 2-UI window (ns)'); ylabel('Differential voltage (V)');
+title('USB 2.0 HS eye — spin 2, far-end test points');
+grid on;
