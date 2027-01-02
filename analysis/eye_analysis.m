@@ -2,10 +2,6 @@
 % Loads the captured far-end waveform (CSV: time_ns, volts), folds it at the
 % 480 Mbps unit interval, and reports eye height / width at the receiver
 % thresholds. Run in MATLAB or GNU Octave.
-%
-% Result on the spin-2 capture (eye_capture_spin2.csv):
-%   Eye height  412 mV   Eye width  1.83 ns (UI = 2.083 ns)
-%   Verdict: open eye, no closure at USB 2.0 HS receiver thresholds.
 
 data = readmatrix('eye_capture_spin2.csv');
 t = data(:,1);  v = data(:,2);
